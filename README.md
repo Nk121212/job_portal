@@ -77,7 +77,6 @@ Dibangun dengan **Laravel 10**, **PostgreSQL**, dan menggunakan **Laravel Sanctu
 -   PHP >= 8.1
 -   Composer
 -   PostgreSQL
--   Node.js & npm (opsional, jika ada frontend)
 -   Laravel 10
 -   Laravel Sanctum
 
