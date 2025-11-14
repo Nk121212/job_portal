@@ -88,7 +88,16 @@ Dibangun dengan **Laravel 10**, **PostgreSQL**, dan menggunakan **Laravel Sanctu
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/username/koperasi-nusantara.git
-cd koperasi-nusantara
+git clone https://github.com/Nk121212/job_portal.git
+cd job_portal
+composer install
+cp .env.example .env
+setup .env file sesuaikan dengan available database yang kamu miliki
+php artisan key:generate
+php artisan storage:link
+composer require laravel/sanctum
+php artisan vendor:publish --provider="Laravel\Sanctum\SanctumServiceProvider"
+php artisan migrate:fresh --seed
+php artisan serve
 
 ```
